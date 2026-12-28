@@ -8,6 +8,8 @@ Every task runs on one agent and model chosen from the **model picker below the 
   - Picking **another model from the same agent** applies it on the next turn in the same session.
   - Picking **a model from another agent** hands the same task over to the new agent — keeping your conversation, proposed changes, review decisions and unsent draft in place, and passing prior requests and replies to the new agent on the next turn.
 
+To close the picker, click the model button again, click anywhere in the review pane, or press `Esc` while the picker has focus.
+
 ![Switching agents and models below the chat composer](../assets/readme-showcase/why-agents.png)
 
 ## Set up an agent
